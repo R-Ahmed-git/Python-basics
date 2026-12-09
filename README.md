@@ -19,6 +19,8 @@ python/
 │   └── loops.py
 ├── oop/
 │   └── oop.py
-└── operators/
-    └── operators.py
+├── operators/
+│   └── operators.py
+└── practical_practice/
+    └── Practical Practice.py
 ```
