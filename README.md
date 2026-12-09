@@ -4,7 +4,7 @@ How to python 101
 ## Folders
 
 ```
-python/
+Python-basics/
 ├── List/
 │   └── List.py
 ├── basics/
